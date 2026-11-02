@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wayfarer | Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="travel_recommendation.html">Wayfarer</a>
+  <nav class="links">
+    <a href="travel_recommendation.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+  <form class="search" id="searchForm" role="search">
+    <input id="searchInput" type="search" placeholder="Try beach, temple or country" aria-label="Search destinations">
+    <button type="submit" id="searchBtn">Search</button>
+    <button type="button" id="clearBtn" class="ghost">Clear</button>
+  </form>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Explore the world, one destination at a time</h1>
+      <p>Wayfarer helps you find beaches, temples and countries worth the journey. Discover local culture, quiet shores and ancient places, then plan the trip that fits you.</p>
+      <a class="btn" href="contact.html">Book Now</a>
+      <div class="social">
+        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://x.com" target="_blank" rel="noopener">X</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+  </section>
+  <section class="results-wrap">
+    <div id="results" class="results" aria-live="polite"></div>
+  </section>
+</main>
+<footer>&copy; 2026 Wayfarer Travel</footer>
+<script src="travel_recommendation.js"></script>
+</body>
+</html>
